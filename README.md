@@ -1,6 +1,7 @@
 # Scoring crédit pour des clients à historique bancaire limité
 
 Modèle de probabilité de défaut, grille de score et règle d'acceptation, avec explication des décisions et contrôle de l'équité.
+**Démo en ligne :** https://https://scoring-credit-dieng.streamlit.app/
 
 ## Contexte
 
