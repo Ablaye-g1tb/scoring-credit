@@ -7,3 +7,4 @@ models/*
 __pycache__/
 .ipynb_checkpoints/
 *.csvPLAN.md
+!models/scoring.joblib
