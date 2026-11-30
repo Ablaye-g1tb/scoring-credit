@@ -1,0 +1,9 @@
+venv/
+.venv/
+data/raw/*
+!data/raw/.gitkeep
+models/*
+!models/.gitkeep
+__pycache__/
+.ipynb_checkpoints/
+*.csvPLAN.md
