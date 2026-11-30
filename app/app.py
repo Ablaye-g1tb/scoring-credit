@@ -37,7 +37,7 @@ with st.form("demande"):
     c1, c2 = st.columns(2)
     revenu = c1.number_input("Revenu annuel", 10_000, 5_000_000, 180_000, step=10_000)
     credit = c2.number_input("Montant du crédit", 10_000, 5_000_000, 500_000, step=10_000)
-    annuite = c1.number_input("Annuité", 1_000, 500_000, 25_000, step=1_000)
+    annuite = c1.number_input("Mensualité", 1_000, 500_000, 25_000, step=1_000)
     prix_bien = c2.number_input("Prix du bien", 10_000, 5_000_000, 450_000, step=10_000)
     age = c1.slider("Âge", 20, 70, 35)
     anciennete = c2.slider("Ancienneté dans l'emploi (ans)", 0, 40, 5)

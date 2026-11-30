@@ -4,7 +4,8 @@ data/raw/*
 !data/raw/.gitkeep
 models/*
 !models/.gitkeep
+!models/scoring.joblib
 __pycache__/
 .ipynb_checkpoints/
-*.csvPLAN.md
-!models/scoring.joblib
+*.csv
+PLAN.md
